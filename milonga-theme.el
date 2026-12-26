@@ -117,7 +117,7 @@ Theme customizations available in the milonga-theme group.")
       (faces
        '(;; The DEFAULT face doesn't seem to like inheritance, so we
 	 ;; set the attributes directly.
-	 (default :foreground gray-6 :background gray-1)
+	 (default :family "Monaco" :foreground gray-6 :background gray-1)
 
 	 (fringe :inherit gray-2-background)
 	 (mode-line :box (:line-width -1 :style released-button)
